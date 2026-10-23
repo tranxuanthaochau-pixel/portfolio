@@ -476,7 +476,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tagline: "Reached over 500K users monthly while coordinating 30+ KOC collaborations.",
       kpis: [
         { value: "500K+", label: "Monthly Reach" },
-        { value: "+40%", label: "Engagement Lift" },
+        { value: "+20%", label: "Engagement Lift" },
         { value: "30+", label: "KOCs Managed" },
         { value: "12x", label: "Content Assets" }
       ],
@@ -486,13 +486,13 @@ document.addEventListener('DOMContentLoaded', () => {
       strategy: [
         "Sourced and coordinated collaborations with 30+ qualified family and kids KOC handles.",
         "Drove consistent reach metrics of over 500,000 unique target users per month.",
-        "Increased core engagement ratios by 40% using optimized paid boost strategies.",
+        "Increased core engagement ratios by 20% using optimized paid boost strategies.",
         "Organized attribution tracking links for creator-driven content campaigns."
       ],
       tools: ["Facebook Ads", "Instagram Ads", "KOC Networks", "Attribution Links", "Google Analytics"],
       results: [
         "Pushed total monthly unique reach benchmarks past 500,000 users.",
-        "Drove a 40% rise in organic interactions on promoted media posts.",
+        "Drove a 20% rise in organic interactions on promoted media posts.",
         "Coordinated 30+ creator partnerships with high delivery accuracy."
       ],
       beforeAfter: {
